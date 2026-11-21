@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="24" viewBox="0 0 26 24" fill="none">
+  <path d="M10.86 23.09c-.15 0-.29-.06-.39-.18L.14 11.7a.55.55 0 0 1-.04-.69c.16-.21.44-.28.67-.17l9.44 4.42c.08.04.17.02.23-.04L24.84.17c.2-.2.51-.23.73-.05.23.18.28.49.12.73L11.38 22.78c-.02.03-.05.06-.07.09l-.06.06c-.1.1-.24.16-.39.16Z" fill="url(#bc-check)"/>
+  <defs>
+    <linearGradient id="bc-check" x1="0" y1="12" x2="26" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8248D6"/>
+      <stop offset="1" stop-color="#4F10A9"/>
+    </linearGradient>
+  </defs>
+</svg>
