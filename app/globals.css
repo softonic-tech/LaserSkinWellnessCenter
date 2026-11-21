@@ -195,3 +195,102 @@
 .bbl-cta p{width:100%;font-size:32px;line-height:1.2em}
 .bbl-cta a{font-size:18px}
 }
+.lbbl-hero,.lbbl-about,.lbbl-diff,.lbbl-benefits,.lbbl-recovery,.lbbl-say,.lbbl-faq,.lbbl-finance{letter-spacing:0;word-spacing:0}
+.lbbl-hero{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:778px;padding:0 8%;background:#4a2c73 url('/images/liquid/hero.webp') center/cover no-repeat;color:#fff}
+.lbbl-hero-row{display:grid;grid-template-columns:2.3fr .7fr 1.7fr;align-items:end;width:100%;gap:0}
+.lbbl-hero-copy{display:flex;flex-direction:column;padding-bottom:115px}
+.lbbl-hero h1{margin:0;font-family:Karla,Arial,sans-serif;font-weight:500;font-size:70px;line-height:1.2em;letter-spacing:0;word-spacing:0;text-transform:uppercase;text-align:left;color:#fff}
+.lbbl-hero p{margin:0;font-family:Karla,Arial,sans-serif;font-weight:300;font-size:18px;line-height:27px;letter-spacing:0;word-spacing:0;text-align:left;color:#fff}
+.lbbl-orbit{justify-self:start;width:191px;margin:0 0 0 -48px;padding-bottom:92px;line-height:0;z-index:2}
+.lbbl-orbit img{width:100%;height:auto}
+.lbbl-about{position:relative;display:flex;justify-content:center;align-items:center;min-height:632px;margin:8vw 0;padding:0 2rem;background:#fff url('/images/liquid/about.webp') center center/cover no-repeat}
+.lbbl-about::before{content:none}
+.lbbl-about-inner{position:relative;z-index:1;display:flex;align-items:center;width:100%;max-width:1250px}
+.lbbl-film{flex:0 0 28%;width:28%;display:flex;align-items:center}
+.lbbl-film iframe{width:100%;height:auto;aspect-ratio:640/750;border:0}
+.lbbl-about-copy{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;flex:0 0 70%;width:70%;max-width:none;min-height:560px;padding:62px 0 48px 5.316vw}
+.lbbl-about h2,.lbbl-diff h2,.lbbl-benefits h2,.lbbl-recovery h2,.lbbl-faq h2{margin:0;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:3.32vw;line-height:1.3em;letter-spacing:0;word-spacing:0;text-transform:uppercase;color:#000}
+.lbbl-about h2{display:block;width:100%;min-height:0;margin:0;padding:0;text-align:start;color:#000}
+.lbbl-about-text{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;width:100%;max-width:640px;min-height:0;margin-top:159px;padding:0;gap:1.329vw}
+.lbbl-about p{max-width:640px;margin:0;font-family:Karla,Arial,sans-serif;font-weight:400;font-size:1.329vw;line-height:1.55em;letter-spacing:0;word-spacing:0;text-align:left;color:#fff}
+.lbbl-about .lbbl-book{margin-top:0}
+.lbbl-book{display:inline-block;margin-top:28px;padding:20px 45px;background:linear-gradient(90deg,#8248d6 40%,#4f10a9 100%);color:#fff;font-family:Karla,Arial,sans-serif;font-weight:400;font-size:20px;line-height:1;letter-spacing:0;word-spacing:0}
+.lbbl-diff{padding:0 8vw 3vw}
+.lbbl-diff h2,.lbbl-benefits h2,.lbbl-faq h2,.lbbl-say h2{text-align:center}
+.lbbl-diff .bbl-scroller{margin-top:40px}
+.lbbl-benefits{padding:0 4.68vw 64px}
+.lbbl-benefits h2{margin-bottom:36px}
+.lbbl-benefit-row{display:flex;gap:25px}
+.lbbl-benefit-row article{flex:1;min-height:360px;padding:24px 16px;text-align:center}
+.lbbl-benefit-row img{width:auto;height:65px;margin:0 auto;display:block}
+.lbbl-benefit-row h3{margin:18px 0 0;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:24px;line-height:1.2em;letter-spacing:0;word-spacing:0;text-transform:uppercase;color:#1a0832}
+.lbbl-benefit-row p{margin:12px 0 0;font-family:Karla,Arial,sans-serif;font-weight:400;font-size:18px;line-height:1.5em;letter-spacing:0;word-spacing:0;color:#1a0832}
+.lbbl-recovery{display:flex;align-items:center;gap:48px;padding:8vw}
+.lbbl-recovery-copy{flex:1.1}
+.lbbl-recovery h3{margin:18px 0 0;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:24px;line-height:1.6em;letter-spacing:0;word-spacing:0;color:#1a0832}
+.lbbl-recovery p{display:flex;align-items:flex-start;gap:10px;margin:16px 0 0;font-family:Karla,Arial,sans-serif;font-weight:300;font-size:20px;line-height:1.6em;letter-spacing:0;word-spacing:0;color:#1a0832}
+.lbbl-recovery p img{width:28px;height:28px;flex:0 0 28px;margin-top:2px}
+.lbbl-recovery-photo{width:min(420px,42%);height:auto}
+.lbbl-say{display:flex;flex-direction:column;align-items:center;gap:60px;padding:5rem 2rem;background:#2a0d62 url('/images/liquid/card.webp') center/cover no-repeat}
+.lbbl-say h2{margin:0;width:100%;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:50px;line-height:1.1;letter-spacing:0;word-spacing:0;text-transform:uppercase;color:#fff}
+.lbbl-say-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%}
+.lbbl-say article{min-height:30vh;padding:40px;background:linear-gradient(73deg,#462981 0%,#200253 54%);color:#fff}
+.lbbl-say h3{margin:0;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:24px;line-height:36px;letter-spacing:0;word-spacing:0;color:#fff}
+.lbbl-say p{margin:12px 0 0;font-family:Karla,Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55em;letter-spacing:0;word-spacing:0;color:#fff}
+.lbbl-faq{padding:8vw;background:#f8f5ff}
+.lbbl-faq h2{margin-bottom:30px}
+.lbbl-faq .faq p a{color:#fff;text-decoration:underline}
+.lbbl-finance .finance-copy h2{font-family:Karla,Arial,sans-serif;font-weight:700;font-size:3.32vw;line-height:70px;letter-spacing:0;word-spacing:0;text-transform:uppercase}
+.lbbl-finance .finance-copy p{font-family:Karla,Arial,sans-serif;font-weight:400;font-size:30px;line-height:1.2;letter-spacing:0;word-spacing:0}
+@media(max-width:1200px){
+.lbbl-hero h1{font-size:50px;line-height:1.2em}
+.lbbl-about h2,.lbbl-diff h2,.lbbl-benefits h2,.lbbl-recovery h2,.lbbl-faq h2,.lbbl-say h2{font-size:40px;line-height:1.2em}
+.lbbl-about p{font-size:18px}
+.lbbl-finance .finance-copy h2{font-size:40px;line-height:1.2}
+}
+@media(max-width:1024px){
+.lbbl-hero-row{grid-template-columns:1fr;justify-items:center;padding:70px}
+.lbbl-hero-gap{display:none}
+.lbbl-hero-copy{align-items:center;gap:20px;padding-bottom:0}
+.lbbl-hero h1,.lbbl-hero p{text-align:center}
+.lbbl-orbit{margin:0;padding-bottom:0;justify-self:end}
+}
+@media(max-width:1000px){
+.lbbl-recovery{flex-direction:column;min-height:0;margin:48px 0;padding:48px 24px}
+.lbbl-about{min-height:0;margin:48px 0;padding:32px 30px 0}
+.lbbl-about::before{height:70%}
+.lbbl-about-inner{flex-direction:column}
+.lbbl-film,.lbbl-about-copy{flex:none;width:100%}
+.lbbl-film iframe{max-width:80%;margin:0 auto}
+.lbbl-about-copy{min-height:0;padding:32px 0 40px;justify-content:flex-start}
+.lbbl-about h2{font-size:40px;color:#fff}
+.lbbl-about-text{margin-top:0;padding:28px 8px 8px}
+.lbbl-about p{font-size:16px}
+.lbbl-benefit-row{flex-wrap:wrap}
+.lbbl-benefit-row article{flex:1 1 240px;min-height:0}
+.lbbl-say-grid{grid-template-columns:1fr 1fr}
+.lbbl-recovery-photo{width:min(420px,100%)}
+.lbbl-faq{padding:48px 24px}
+}
+@media(max-width:700px){
+.lbbl-hero{min-height:0;padding:1rem;background-position:top right}
+.lbbl-hero-row{grid-template-columns:1fr;padding:40px 0;justify-items:center}
+.lbbl-hero-copy{padding-bottom:0;align-items:center}
+.lbbl-hero-gap{display:none}
+.lbbl-hero h1{font-size:37px;line-height:47px;text-align:center}
+.lbbl-hero p{max-width:280px;padding-bottom:40px;text-align:center}
+.lbbl-orbit{width:160px;margin:0 0 40px auto;padding-bottom:0}
+.lbbl-about{margin:50px 0 0;padding:0;min-height:0}
+.lbbl-about h2{font-size:34px;line-height:1.3em}
+.lbbl-about p{font-size:16px}
+.lbbl-about-copy{padding:40px 20px 50px}
+.lbbl-diff h2,.lbbl-benefits h2,.lbbl-recovery h2,.lbbl-faq h2,.lbbl-say h2{font-size:32px;line-height:1.2em}
+.lbbl-diff{padding:0 16px 32px}
+.lbbl-benefits{padding:0 16px 40px}
+.lbbl-benefit-row{flex-direction:column}
+.lbbl-say{padding:48px 16px;gap:28px}
+.lbbl-say-grid{grid-template-columns:1fr}
+.lbbl-say article{min-height:0;padding:24px}
+.lbbl-finance .finance-copy h2{font-size:32px;line-height:1.2}
+.lbbl-finance .finance-copy p{font-size:22px}
+}
