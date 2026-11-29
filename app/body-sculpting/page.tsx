@@ -147,7 +147,7 @@ export default function BodySculpting(){
         <p>The cost of body sculpting in Chicago, IL, ranges from $750 to $1,500 per session. The number of recommended procedures is usually four, spaced 2-3 days apart, so the total price for a full body sculpting therapy typically falls between $3,000 and $6,000. Factors that influence the per-session cost include:</p>
         <ul>{factors.map(item=><li key={item}>{item}</li>)}</ul>
         <p>In Chicago, body sculpting is becoming increasingly popular as the overall cosmetic industry grows. Therefore, some practices offer discounted rates if patients purchase 4-6 sessions upfront as part of a body sculpting package. At Laser Skin and Wellness Center, patients can find the most favorable conditions for body sculpting in the city. Although body sculpting is not covered by insurance, we offer financing plans to help people break down the overall payment into smaller parts. With visible muscle-building results after just four 30-minute sessions, many patients find body sculpting a worthwhile investment.</p>
-        <a className="bc-book" href={BOOK} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+        <a className="bc-book" href="/financing">Explore Financing Options</a>
       </div>
     </section>
 

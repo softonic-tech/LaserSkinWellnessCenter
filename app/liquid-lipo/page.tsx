@@ -4,7 +4,7 @@ import {ChevronLeft,ChevronRight,ChevronUp} from 'lucide-react';
 import SiteFrame from '../components/SiteFrame';
 
 const BOOK='https://www.joinblvd.com/b/laser-skin-and-wellness/widget#/cart/menu?skipRedirect=true';
-const FINANCE='https://laserskinwellnesscenter.com/financing/';
+const FINANCE='/financing';
 
 const steps=[
   {icon:'step1.png',title:'Preparation',ghost:false,body:'During a consultation, Dr. Parikh or a member of her team reviews the patient\'s medical history to make sure that this treatment is suitable for their needs. She or a member of her team cleans the target area to ensure that it is free from oils, lotions, or any other substances that could interfere with the treatment.'},
@@ -169,7 +169,7 @@ export default function LiquidLipo(){
       <div>
         <h2>Cost of Liquid Lipo<br/>in Chicago</h2>
         <p>The cost of injectable Liquid Lipo treatment in Chicago, IL, ranges from <strong>$400 - $600</strong> per visit. The final price depends on the extent of the treated area and the number of sessions. To get the best Liquid Lipo, Chicago residents should schedule a consultation with Dr. Parikh in our comfortable med spa. We will provide an accurate cost estimate and offer various financing options.</p>
-        <a className="bc-book" href={FINANCE} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+        <a className="bc-book" href={FINANCE}>Explore Financing Options</a>
       </div>
     </section>
 

@@ -1,0 +1,1060 @@
+{
+  "categories": [
+    {
+      "group": "body",
+      "slug": "body-contouring",
+      "name": "Body Contouring"
+    },
+    {
+      "group": "body",
+      "slug": "laser-hair-removal",
+      "name": "Laser Hair Removal"
+    },
+    {
+      "group": "body",
+      "slug": "liquid-bbl",
+      "name": "Liquid BBL"
+    },
+    {
+      "group": "body",
+      "slug": "liquid-lipo-body",
+      "name": "Liquid Lipo"
+    },
+    {
+      "group": "body",
+      "slug": "muscle-sculpt",
+      "name": "Muscle Sculpt"
+    },
+    {
+      "group": "body",
+      "slug": "oligio-skin-tightening",
+      "name": "Oligio Skin Tightening"
+    },
+    {
+      "group": "face",
+      "slug": "facials",
+      "name": "Facials"
+    },
+    {
+      "group": "face",
+      "slug": "laser-genesis",
+      "name": "Laser Genesis"
+    },
+    {
+      "group": "face",
+      "slug": "vampire-facial",
+      "name": "Vampire Facial"
+    },
+    {
+      "group": "face",
+      "slug": "fillers",
+      "name": "Fillers"
+    },
+    {
+      "group": "face",
+      "slug": "botox",
+      "name": "Botox"
+    }
+  ],
+  "cases": [
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-24",
+      "title": "Body Contouring – Case 24",
+      "gender": "Female",
+      "alt": "Before and after body contouring case 24: side torso comparison showing improved body contour",
+      "image": "/images/ba/cases/body-contouring-case-24.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-23",
+      "title": "Body Contouring – Case 23",
+      "gender": "Female",
+      "alt": "Before and after body contouring case 23: side torso comparison showing improved body contour",
+      "image": "/images/ba/cases/body-contouring-case-23.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-22",
+      "title": "Body Contouring – Case 22",
+      "gender": "Male",
+      "alt": "Before and after body contouring case 22 v2: front torso comparison showing reduced abdominal fullness",
+      "image": "/images/ba/cases/body-contouring-case-22.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-21",
+      "title": "Body Contouring – Case 21",
+      "gender": "Female",
+      "alt": "Before and after body contouring case 21 v2: front torso comparison showing reduced abdominal fullness",
+      "image": "/images/ba/cases/body-contouring-case-21.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-20",
+      "title": "Body Contouring – Case 20",
+      "gender": "Female",
+      "alt": "Before and after torso body contouring results showing improved abdominal definition",
+      "image": "/images/ba/cases/body-contouring-case-20.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-19",
+      "title": "Body Contouring – Case 19",
+      "gender": "Female",
+      "alt": "Before and after abdominal body contouring results showing reduced midsection",
+      "image": "/images/ba/cases/body-contouring-case-19.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-18",
+      "title": "Body Contouring – Case 18",
+      "gender": "Female",
+      "alt": "Before and after torso showing reduced abdominal skin laxity and improved contour",
+      "image": "/images/ba/cases/body-contouring-case-18.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-17",
+      "title": "Body Contouring – Case 17",
+      "gender": "Male",
+      "alt": "Before and after torso comparison showing reduced abdominal hair and skin texture",
+      "image": "/images/ba/cases/body-contouring-case-17.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-16",
+      "title": "Body Contouring – Case 16",
+      "gender": "Female",
+      "alt": "Before and after body sculpting results showing abdominal and thigh definition",
+      "image": "/images/ba/cases/body-contouring-case-16.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-15",
+      "title": "Body Contouring – Case 15",
+      "gender": "Female",
+      "alt": "Before and after comparison of abdomen showing results from 2 Tru Sculpt and 4 body contouring treatments",
+      "image": "/images/ba/cases/body-contouring-case-15.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-14",
+      "title": "Body Contouring – Case 14",
+      "gender": "Female",
+      "alt": "Before and after comparison of abdomen showing results from 5 body contouring and detox wrap treatments",
+      "image": "/images/ba/cases/body-contouring-case-14.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-13",
+      "title": "Body Contouring – Case 13",
+      "gender": "Female",
+      "alt": "Before and after comparison of abdomen showing results from 8 body contouring and 2 detox wrap treatments",
+      "image": "/images/ba/cases/body-contouring-case-13.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-12",
+      "title": "Body Contouring – Case 12",
+      "gender": "Female",
+      "alt": "Before and after body contouring results showing abdominal and flank tightening after 5 sessions",
+      "image": "/images/ba/cases/body-contouring-case-12.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-11",
+      "title": "Body Contouring – Case 11",
+      "gender": "Female",
+      "alt": "Before and after body contouring results showing abdominal and waist tightening after 3 sessions",
+      "image": "/images/ba/cases/body-contouring-case-11.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-10",
+      "title": "Body Contouring – Case 10",
+      "gender": "Female",
+      "alt": "Before and after abdominal body contouring results after 5 sessions showing improved skin tightness",
+      "image": "/images/ba/cases/body-contouring-case-10.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-9",
+      "title": "Body Contouring – Case 9",
+      "gender": "Female",
+      "alt": "Before and after body contouring results showing reduced skin laxity on buttocks and abdomen",
+      "image": "/images/ba/cases/body-contouring-case-9.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-8",
+      "title": "Body Contouring – Case 8",
+      "gender": "Male",
+      "alt": "Before and after abdominal body contouring showing reduced midsection and improved definition",
+      "image": "/images/ba/cases/body-contouring-case-8.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-7",
+      "title": "Body Contouring – Case 7",
+      "gender": "Male",
+      "alt": "Before and after abdominal and torso body contouring treatment",
+      "image": "/images/ba/cases/body-contouring-case-7.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-6",
+      "title": "Body Contouring – Case 6",
+      "gender": "Female",
+      "alt": "Before and after body contouring showing reduced side and flank area with tattoos",
+      "image": "/images/ba/cases/body-contouring-case-6.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-5",
+      "title": "Body Contouring – Case 5",
+      "gender": "Female",
+      "alt": "Before and after abdominal body contouring showing reduced midsection fullness and improved definition",
+      "image": "/images/ba/cases/body-contouring-case-5.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-4",
+      "title": "Body Contouring – Case 4",
+      "gender": "Female",
+      "alt": "Before and after upper body contouring showing improved abdominal definition and skin tightness",
+      "image": "/images/ba/cases/body-contouring-case-4.webp"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-3",
+      "title": "Body Contouring – Case 3",
+      "gender": "Female",
+      "alt": "Before and after abdominal skin tightening results showing reduced loose skin",
+      "image": "/images/ba/cases/body-contouring-case-3.jpg"
+    },
+    {
+      "group": "body",
+      "category": "body-contouring",
+      "slug": "case-2",
+      "title": "Body Contouring – Case 2",
+      "gender": "Male",
+      "alt": "Tattoo removal progression shown at Day 1, 5 Weeks, and 7 Weeks on male torso",
+      "image": "/images/ba/cases/body-contouring-case-2.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-45",
+      "title": "Liquid BBL – Case 45",
+      "gender": "Female",
+      "alt": "Before and after non-surgical buttock lift on purple background showing lifted and rounded contours",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-45.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-44",
+      "title": "Liquid BBL – Case 44",
+      "gender": "Female",
+      "alt": "Before and after comparison of non-surgical BBL treatment showing gluteal enhancement from back view with Laser Skin and Wellness Center logo",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-44.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-43",
+      "title": "Liquid BBL – Case 43",
+      "gender": "Female",
+      "alt": "Before and after comparison of non-surgical BBL treatment showing gluteal enhancement from back view with Laser Skin and Wellness Center logo",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-43.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-42",
+      "title": "Liquid BBL – Case 42",
+      "gender": "Female",
+      "alt": "Before and after comparison of non-surgical BBL treatment showing gluteal enhancement from back view with Laser Skin and Wellness Center logo",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-42.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-41",
+      "title": "Liquid BBL – Case 41",
+      "gender": "Female",
+      "alt": "Before and after comparison of buttock enhancement results, Laser Skin and Wellness Center logo displayed",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-41.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-40",
+      "title": "Liquid BBL – Case 40",
+      "gender": "Female",
+      "alt": "Before and after non-surgical BBL treatment showing improved buttock shape and skin texture from rear view",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-40.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-39",
+      "title": "Liquid BBL – Case 39",
+      "gender": "Female",
+      "alt": "Rear view before and after non-surgical buttock enhancement showing improved volume and definition",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-39.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-38",
+      "title": "Liquid BBL – Case 38",
+      "gender": "Female",
+      "alt": "Before and after buttock enhancement results wearing green shirt, Laser Skin and Wellness Center logo displayed",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-38.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-37",
+      "title": "Liquid BBL – Case 37",
+      "gender": "Female",
+      "alt": "Before and after buttocks comparison showing increased volume and lift",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-37.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-36",
+      "title": "Liquid BBL – Case 36",
+      "gender": "Female",
+      "alt": "Before and after rear view showing buttocks augmentation with enhanced curves",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-36.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-35",
+      "title": "Liquid BBL – Case 35",
+      "gender": "Female",
+      "alt": "Before and after buttock augmentation, rear view showing enhanced volume and lifted contour",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-35.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-34",
+      "title": "Liquid BBL – Case 34",
+      "gender": "Female",
+      "alt": "Before and after comparison of non-surgical BBL treatment showing gluteal enhancement from back view with Laser Skin and Wellness Center logo",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-34.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-33",
+      "title": "Liquid BBL – Case 33",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks showing increased volume and lift",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-33.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-32",
+      "title": "Liquid BBL – Case 32",
+      "gender": "Female",
+      "alt": "Liquid BBL case 32: Before and after rear view showing increased volume and shape enhancement",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-32.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-31",
+      "title": "Liquid BBL – Case 31",
+      "gender": "Female",
+      "alt": "Liquid BBL case 31: Before and after rear view showing improved projection and contour",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-31.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-30",
+      "title": "Liquid BBL – Case 30",
+      "gender": "Female",
+      "alt": "Liquid BBL case 30: Before and after rear view showing enhanced volume and symmetry",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-30.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-29",
+      "title": "Liquid BBL – Case 29",
+      "gender": "Female",
+      "alt": "Liquid BBL case 29: Before and after rear view showing lifted contour and improved definition",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-29.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-28",
+      "title": "Liquid BBL – Case 28",
+      "gender": "Female",
+      "alt": "Liquid BBL case 28: Before and after rear view showing enhanced shape and projection",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-28.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-27",
+      "title": "Liquid BBL – Case 27",
+      "gender": "Female",
+      "alt": "Liquid BBL case 27: Before and after rear view showing increased volume and contour",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-27.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-26",
+      "title": "Liquid BBL – Case 26",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL with Laser Skin and Wellness Center logo showing buttock volume enhancement",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-26.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-25",
+      "title": "Liquid BBL – Case 25",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL case with Laser Skin and Wellness Center logo showing buttock augmentation results",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-25.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-24",
+      "title": "Liquid BBL – Case 24",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL treatment displaying enhanced buttock curves and definition",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-24.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-23",
+      "title": "Liquid BBL – Case 23",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL results demonstrating improved buttock shape and lift",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-23.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-22",
+      "title": "Liquid BBL – Case 22",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL case showing increased buttock projection and fullness",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-22.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-21",
+      "title": "Liquid BBL – Case 21",
+      "gender": "Female",
+      "alt": "Before and after liquid BBL treatment showing enhanced buttock volume and contour",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-21.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-20",
+      "title": "Liquid BBL – Case 20",
+      "gender": "Female",
+      "alt": "Before and after rear view displaying enhanced buttock shape and projection after liquid BBL treatment",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-20.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-19",
+      "title": "Liquid BBL – Case 19",
+      "gender": "Female",
+      "alt": "Before and after rear view showing fuller, more lifted buttocks with improved contour after liquid BBL",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-19.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-18",
+      "title": "Liquid BBL – Case 18",
+      "gender": "Female",
+      "alt": "Before and after rear view demonstrating increased buttock volume and lift after liquid BBL treatment",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-18.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "liquid-bbl-case-17",
+      "title": "Liquid BBL – Case 17",
+      "gender": "Female",
+      "alt": "Before and after rear view showing enhanced buttock shape and projection after liquid BBL treatment",
+      "image": "/images/ba/cases/liquid-bbl-liquid-bbl-case-17.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-16",
+      "title": "Liquid BBL – Case 16",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks showing skin texture and appearance improvement",
+      "image": "/images/ba/cases/liquid-bbl-case-16.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-15",
+      "title": "Liquid BBL – Case 15",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks and thighs showing tattoo lightening",
+      "image": "/images/ba/cases/liquid-bbl-case-15.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-14",
+      "title": "Liquid BBL – Case 14",
+      "gender": "Female",
+      "alt": "Before and after rear view of lower body showing cellulite improvement and tightening",
+      "image": "/images/ba/cases/liquid-bbl-case-14.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-13",
+      "title": "Liquid BBL – Case 13",
+      "gender": "Female",
+      "alt": "Before and after buttocks treatment comparison showing reduced cellulite appearance",
+      "image": "/images/ba/cases/liquid-bbl-case-13.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-12",
+      "title": "Liquid BBL – Case 12",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks showing lifted and enhanced shape, with measurement patches on right image",
+      "image": "/images/ba/cases/liquid-bbl-case-12.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-11",
+      "title": "Liquid BBL – Case 11",
+      "gender": "Female",
+      "alt": "Rear view of buttocks before and after treatment showing cellulite reduction",
+      "image": "/images/ba/cases/liquid-bbl-case-11.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-10",
+      "title": "Liquid BBL – Case 10",
+      "gender": "Female",
+      "alt": "Rear view before and after buttocks treatment showing skin texture improvement",
+      "image": "/images/ba/cases/liquid-bbl-case-10.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-9",
+      "title": "Liquid BBL – Case 9",
+      "gender": "Female",
+      "alt": "Before and after comparison of buttocks showing reduced cellulite appearance",
+      "image": "/images/ba/cases/liquid-bbl-case-9.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-8",
+      "title": "Liquid BBL – Case 8",
+      "gender": "Female",
+      "alt": "Before and after full lower body treatment showing skin toning with test patches on right side",
+      "image": "/images/ba/cases/liquid-bbl-case-8.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-7",
+      "title": "Liquid BBL – Case 7",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks showing improved fullness and rounded shape",
+      "image": "/images/ba/cases/liquid-bbl-case-7.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-6",
+      "title": "Liquid BBL – Case 6",
+      "gender": "Female",
+      "alt": "Before and after rear view of buttocks showing increased fullness and rounded appearance",
+      "image": "/images/ba/cases/liquid-bbl-case-6.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-5",
+      "title": "Liquid BBL – Case 5",
+      "gender": "Female",
+      "alt": "Before and after rear view showing cellulite improvement on buttocks and legs",
+      "image": "/images/ba/cases/liquid-bbl-case-5.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-4",
+      "title": "Liquid BBL – Case 4",
+      "gender": "Female",
+      "alt": "",
+      "image": "/images/ba/cases/liquid-bbl-case-4.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-3",
+      "title": "Liquid BBL – Case 3",
+      "gender": "Female",
+      "alt": "Before and after rear view showing abdominal and buttock contouring results",
+      "image": "/images/ba/cases/liquid-bbl-case-3.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-2",
+      "title": "Liquid BBL – Case 2",
+      "gender": "Female",
+      "alt": "Before and after rear view showing buttock enhancement results",
+      "image": "/images/ba/cases/liquid-bbl-case-2.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-bbl",
+      "slug": "case-1",
+      "title": "Liquid BBL – Case 1",
+      "gender": "Female",
+      "alt": "Before and after comparison of buttock enhancement results",
+      "image": "/images/ba/cases/liquid-bbl-case-1.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "liquid-lipo-case-6",
+      "title": "Liquid Lipo – Case 6",
+      "gender": "Female",
+      "alt": "Before and after liquid lipo treatment showing reduced abdominal bloating and improved waistline",
+      "image": "/images/ba/cases/liquid-lipo-body-liquid-lipo-case-6.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "liquid-lipo-case-5",
+      "title": "Liquid Lipo – Case 5",
+      "gender": "Female",
+      "alt": "Before and after liquid lipo treatment showing reduced abdominal fullness and improved definition",
+      "image": "/images/ba/cases/liquid-lipo-body-liquid-lipo-case-5.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "liquid-lipo-case-4",
+      "title": "Liquid Lipo – Case 4",
+      "gender": "Female",
+      "alt": "Before and after Liquid Lipo treatment showing reduced abdominal fullness and improved waist definition",
+      "image": "/images/ba/cases/liquid-lipo-body-liquid-lipo-case-4.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "case-3",
+      "title": "Liquid Lipo – Case 3",
+      "gender": "Female",
+      "alt": "Before and after abdominal contouring comparison showing reduced midsection",
+      "image": "/images/ba/cases/liquid-lipo-body-case-3.jpg"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "case-2",
+      "title": "Liquid Lipo – Case 2",
+      "gender": "Female",
+      "alt": "Before and after arm contouring treatment with Liquid Lipo topical fat dissolve",
+      "image": "/images/ba/cases/liquid-lipo-body-case-2.webp"
+    },
+    {
+      "group": "body",
+      "category": "liquid-lipo-body",
+      "slug": "case-1",
+      "title": "Liquid Lipo – Case 1",
+      "gender": "Female",
+      "alt": "Before and after abdominal body contouring treatment showing reduced midsection",
+      "image": "/images/ba/cases/liquid-lipo-body-case-1.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-9",
+      "title": "Oligio Case 9",
+      "gender": "Female",
+      "alt": "Before and after abdominal area showing reduced appearance of stretch marks and improved skin texture",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-9.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-8",
+      "title": "Oligio Case 8",
+      "gender": "Female",
+      "alt": "Before and after arm showing reduced appearance of a scar",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-8.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-7",
+      "title": "Oligio Case 7",
+      "gender": "Female",
+      "alt": "Before and after profile view of face showing improved skin texture and definition",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-7.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-6",
+      "title": "Oligio Case 6",
+      "gender": "Female",
+      "alt": "Before and after profile view of face showing improved skin tightness and facial contours with Oligio treatment",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-6.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-5",
+      "title": "Oligio Case 5",
+      "gender": "Female",
+      "alt": "Before and after abdominal skin tightening with Oligio treatment, showing improved skin texture and firmness",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-5.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-4",
+      "title": "Oligio Case 4",
+      "gender": "Female",
+      "alt": "Before and after side profile comparison demonstrating skin tightening treatment outcomes",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-4.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-3",
+      "title": "Oligio Case 3",
+      "gender": "Female",
+      "alt": "Before and after profile comparison showing improved jawline and skin tightening on neck",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-3.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-2",
+      "title": "Oligio Case 2",
+      "gender": "Female",
+      "alt": "Before and after profile comparison showing jawline definition improvement",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-2.webp"
+    },
+    {
+      "group": "body",
+      "category": "oligio-skin-tightening",
+      "slug": "oligio-case-1",
+      "title": "Oligio Case 1",
+      "gender": "Female",
+      "alt": "Before and after Olgio treatment showing enhanced lip volume and improved facial contours from side profile",
+      "image": "/images/ba/cases/oligio-skin-tightening-oligio-case-1.webp"
+    },
+    {
+      "group": "face",
+      "category": "laser-genesis",
+      "slug": "laser-genesis-3",
+      "title": "Laser Genesis – Case 3",
+      "gender": "Female",
+      "alt": "Before and after Laser Genesis treatment showing improved skin texture and reduced facial redness",
+      "image": "/images/ba/cases/laser-genesis-laser-genesis-3.webp"
+    },
+    {
+      "group": "face",
+      "category": "laser-genesis",
+      "slug": "case-2",
+      "title": "Laser Genesis – Case 2",
+      "gender": "Female",
+      "alt": "Before and after comparison of facial skin texture showing smoother, more refined appearance",
+      "image": "/images/ba/cases/laser-genesis-case-2.webp"
+    },
+    {
+      "group": "face",
+      "category": "laser-genesis",
+      "slug": "case-1",
+      "title": "Laser Genesis – Case 1",
+      "gender": "Female",
+      "alt": "Before and after comparison of acne-prone skin showing reduced redness and blemishes",
+      "image": "/images/ba/cases/laser-genesis-case-1.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "fillers-case-18",
+      "title": "Fillers – Case 18",
+      "gender": "Female",
+      "alt": "Before and after dermal filler treatment showing enhanced lip volume and definition from side profile",
+      "image": "/images/ba/cases/fillers-fillers-case-18.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-17",
+      "title": "Fillers – Case 17",
+      "gender": "Female",
+      "alt": "Before and after profile comparison showing facial balance and enhanced cheek definition with Laser Skin and Wellness Center logo",
+      "image": "/images/ba/cases/fillers-case-17.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-16",
+      "title": "Fillers – Case 16",
+      "gender": "Female",
+      "alt": "Before and after comparison of lips showing enhanced fullness and definition",
+      "image": "/images/ba/cases/fillers-case-16.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-15",
+      "title": "Fillers – Case 15",
+      "gender": "Female",
+      "alt": "Before and after close-up of lips showing fuller appearance and enhanced color",
+      "image": "/images/ba/cases/fillers-case-15.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-14",
+      "title": "Fillers – Case 14",
+      "gender": "Female",
+      "alt": "Before and after lip enhancement showing increased volume and definition",
+      "image": "/images/ba/cases/fillers-case-14.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-13",
+      "title": "Fillers – Case 13",
+      "gender": "Female",
+      "alt": "Side-by-side profile view of patient showing refined facial contours after treatment",
+      "image": "/images/ba/cases/fillers-case-13.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-12",
+      "title": "Fillers – Case 12",
+      "gender": "Female",
+      "alt": "Before and after lip filler treatment showing enhanced fullness and color",
+      "image": "/images/ba/cases/fillers-case-12.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-11",
+      "title": "Fillers – Case 11",
+      "gender": "Female",
+      "alt": "Before and after lip enhancement showing fuller lips with glossy finish",
+      "image": "/images/ba/cases/fillers-case-11.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-10",
+      "title": "Fillers – Case 10",
+      "gender": "Female",
+      "alt": "Before and after under-eye area showing reduced puffiness and dark circles",
+      "image": "/images/ba/cases/fillers-case-10.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-9",
+      "title": "Fillers – Case 9",
+      "gender": "Female",
+      "alt": "Before and after lip augmentation comparison showing increased lip volume and shape enhancement",
+      "image": "/images/ba/cases/fillers-case-9.webp"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-8",
+      "title": "Fillers – Case 8",
+      "gender": "Female",
+      "alt": "Before and after lip filler treatment showing enhanced lip fullness and hydration",
+      "image": "/images/ba/cases/fillers-case-8.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-7",
+      "title": "Fillers – Case 7",
+      "gender": "Female",
+      "alt": "Before and after lip augmentation showing fuller lips with increased volume and definition",
+      "image": "/images/ba/cases/fillers-case-7.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-6",
+      "title": "Fillers – Case 6",
+      "gender": "Female",
+      "alt": "Before and after lip filler results showing increased lip fullness and color",
+      "image": "/images/ba/cases/fillers-case-6.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-5",
+      "title": "Fillers – Case 5",
+      "gender": "Female",
+      "alt": "Before and after lip augmentation treatment with enhanced volume and plumpness",
+      "image": "/images/ba/cases/fillers-case-5.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-4",
+      "title": "Fillers – Case 4",
+      "gender": "Female",
+      "alt": "Before and after lip enhancement showing improved lip fullness and definition",
+      "image": "/images/ba/cases/fillers-case-4.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-3",
+      "title": "Fillers – Case 3",
+      "gender": "Female",
+      "alt": "Before and after lip filler results displaying fuller lips with glossy finish",
+      "image": "/images/ba/cases/fillers-case-3.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-2",
+      "title": "Fillers – Case 2",
+      "gender": "Female",
+      "alt": "Before and after lip augmentation with increased volume and enhanced shape",
+      "image": "/images/ba/cases/fillers-case-2.jpg"
+    },
+    {
+      "group": "face",
+      "category": "fillers",
+      "slug": "case-1",
+      "title": "Fillers – Case 1",
+      "gender": "Female",
+      "alt": "Before and after lip enhancement treatment showing fuller, more defined lips",
+      "image": "/images/ba/cases/fillers-case-1.jpg"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "botox-case-7",
+      "title": "Botox – Case 7",
+      "gender": "Female",
+      "alt": "Before and after Botox treatment showing reduced forehead lines and lifted brow appearance",
+      "image": "/images/ba/cases/botox-botox-case-7.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "botox-case-6",
+      "title": "Botox – Case 6",
+      "gender": "Female",
+      "alt": "Before and after Botox treatment showing smoothed forehead wrinkles",
+      "image": "/images/ba/cases/botox-botox-case-6.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "botox-case-5",
+      "title": "Botox – Case 5",
+      "gender": "Female",
+      "alt": "Before and after Botox treatment showing reduced crow&apos;s feet and forehead lines",
+      "image": "/images/ba/cases/botox-botox-case-5.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "case-4",
+      "title": "Botox – Case 4",
+      "gender": "Female",
+      "alt": "Before and after comparison of forehead and eye area showing reduced fine lines and wrinkles",
+      "image": "/images/ba/cases/botox-case-4.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "case-3",
+      "title": "Botox – Case 3",
+      "gender": "Female",
+      "alt": "Before and after comparison showing smoother forehead with improved skin texture after laser treatment",
+      "image": "/images/ba/cases/botox-case-3.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "case-2",
+      "title": "Botox – Case 2",
+      "gender": "Female",
+      "alt": "Before and after comparison showing forehead with reduced wrinkles after Botox treatment",
+      "image": "/images/ba/cases/botox-case-2.webp"
+    },
+    {
+      "group": "face",
+      "category": "botox",
+      "slug": "case-1",
+      "title": "Botox – Case 1",
+      "gender": "Female",
+      "alt": "Before and after forehead showing reduced fine lines and smoother texture",
+      "image": "/images/ba/cases/botox-case-1.jpg"
+    }
+  ]
+}

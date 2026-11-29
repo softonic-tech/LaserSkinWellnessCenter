@@ -169,7 +169,7 @@ export default function LaserHairRemoval(){
           <h2>Cost of Laser Hair<br/>Removal</h2>
           <p>Laser hair removal cost in Chicago varies from <b>$150 to $450 per session</b>. The price depends on the size of the area being treated and the number of procedures needed. Places like the upper lip require less time than larger zones, such as the legs or back. Depending on the area, patients need 2-6 sessions to achieve the desired results. Other important factors include the <b>density of the hair and its growth cycle</b>. People with coarse, dense hair may need more treatments to remove it successfully.</p>
           <p>During a consultation at our center, Dr. Parikh evaluates the patient’s condition and recommends a customized treatment plan. She provides an exact price quote for the recommended number of procedures based on the location(s) being treated and hair type. We also offer Cherry financing to make our body treatments more affordable and convenient.</p>
-          <a className="bc-book" href={BOOK} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+          <a className="bc-book" href="/financing">Explore Financing Options</a>
         </div>
       </div>
     </section>

@@ -4,8 +4,9 @@ import {ChevronLeft,ChevronRight,ChevronUp} from 'lucide-react';
 import SiteFrame from '../components/SiteFrame';
 
 const BOOK='https://www.joinblvd.com/b/laser-skin-and-wellness/widget#/cart/menu?skipRedirect=true';
-const FINANCE='https://laserskinwellnesscenter.com/financing/';
-const FILLERS='https://laserskinwellnesscenter.com/fillers/';
+const FINANCE='/financing';
+const FILLERS='/fillers';
+const FACIALS='/facials';
 
 const toc:[string,string][]=[
   ['#what','What Is Botox?'],
@@ -38,7 +39,6 @@ const steps=[
   ['Injecting Botox','Using a fine needle, the provider injects tiny amounts of Botox directly into the muscle. Most patients feel minimal pain from this procedure, describing it as pinpricks. The provider may massage the injection site lightly to distribute the Botox.'],
   ['Procedure Complete','Once all the planned areas have been treated, the procedure is complete. No bandaging or specific aftercare is required. Most patients resume normal activities immediately with minimal downtime. The Botox takes effect over the next few days and relaxes the muscles to reduce fine lines and wrinkles.']
 ];
-const FACIALS='https://laserskinwellnesscenter.com/facials/';
 const tipCols=[
   [
     'Avoid rubbing or massaging the areas treated with Botox for at least 24 hours after injections.',
@@ -196,7 +196,7 @@ export default function Botox(){
       <div>
         <h2>Cost of Botox in Chicago, IL</h2>
         <p>Botox cost in Chicago ranges from <strong>$10 to $15</strong> per unit. The number of units needed depends on the areas being treated and goals. The exact price for Botox is determined during the initial consultation. Each patient has unique facial anatomy and cosmetic goals. Our experienced aesthetician must evaluate the face, discuss the desired results, and create a treatment plan before offering price quotes. Laser Skin and Wellness Centers offers flexible financing via Cherry to make payments more convenient.</p>
-        <a className="bc-book" href={FINANCE} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+        <a className="bc-book" href={FINANCE}>Explore Financing Options</a>
       </div>
     </section>
 

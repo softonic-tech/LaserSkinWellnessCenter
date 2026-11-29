@@ -4,7 +4,7 @@ import {ChevronRight,ChevronUp} from 'lucide-react';
 import SiteFrame from '../components/SiteFrame';
 
 const BOOK='https://www.joinblvd.com/b/laser-skin-and-wellness/widget#/cart/menu?skipRedirect=true';
-const FINANCE='https://laserskinwellnesscenter.com/financing/';
+const FINANCE='/financing';
 
 const areas=[
   {icon:'face.png',label:'Face'},
@@ -174,7 +174,7 @@ export default function SkinTightening(){
         <h2>How Much Does It Cost to<br/>Tighten Skin in Chicago, IL?</h2>
         <p>Skin tightening costs in Chicago range from <strong>$600 – $900</strong> per session, depending on the treatment area and the specific procedure chosen. Factors such as the clinic’s location, the practitioner’s expertise, and the technology used can also influence the price. Noninvasive treatments like RF energy-based procedures tend to be more affordable than surgical alternatives.</p>
         <p><strong>Laser Skin and Wellness Center</strong> offers consultations for more accurate pricing based on individual needs and goals. Patients can also use <strong>our flexible financing options</strong> to make the procedure more affordable and convenient.</p>
-        <a className="bc-book" href={FINANCE} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+        <a className="bc-book" href={FINANCE}>Explore Financing Options</a>
       </div>
     </section>
 

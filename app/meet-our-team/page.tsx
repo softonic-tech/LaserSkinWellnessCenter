@@ -56,6 +56,6 @@ export default function MeetOurTeam(){
       <p className="close">one treatment at a time</p>
       <a className="team-quote-btn" href="#team-expert">Meet our team <span aria-hidden="true">→</span></a>
     </section>
-    <section className="finance team-finance"><Image src="/images/finan-scaled.webp" alt="" fill sizes="100vw"/><div className="finance-copy"><h2>TREATMENT TODAY, PAY LATER</h2><p>We accept Cherry &amp; CareCredit!</p><a href={BOOK} target="_blank" rel="noopener noreferrer">Explore Financing Options</a></div></section>
+    <section className="finance team-finance"><Image src="/images/finan-scaled.webp" alt="" fill sizes="100vw"/><div className="finance-copy"><h2>TREATMENT TODAY, PAY LATER</h2><p>We accept Cherry &amp; CareCredit!</p><a href="/financing">Explore Financing Options</a></div></section>
   </SiteFrame>;
 }

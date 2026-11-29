@@ -132,7 +132,7 @@ export default function BodyContouring(){
         <h2 className="bc-h">Cost of Body Contouring in Chicago, IL</h2>
         <p>Body contouring costs in Chicago, IL, range from $2,000 - $5,000 depending on the extent and type of procedure. Less complex treatments, such as upper arm contouring or thigh lifts, typically cost between $3,000 and $8,000. More advanced operations like a full body lift may require a higher fee. Therefore, in terms of the prices for surgical body contouring, Chicago is a rather expensive city. However, our center can offer a great alternative to save costs and receive excellent results.</p>
         <p>Patients should schedule a consultation with Dr. Parikh to get an accurate price quote for their body contouring plan. We also offer Cherry financing to make our procedures more affordable and easier to manage.</p>
-        <a className="bc-book" href={BOOK} target="_blank" rel="noopener noreferrer">Explore Financing Options</a>
+        <a className="bc-book" href="/financing">Explore Financing Options</a>
       </div>
       <Image className="bc-cost-photo" src="/images/body/cost-of-body-contouring-in-chicago-il.webp" alt="Cost of body contouring in Chicago" width={651} height={811}/>
     </section>

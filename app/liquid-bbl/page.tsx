@@ -136,6 +136,6 @@ export default function LiquidBbl(){
       </div>
     </section>
 
-    <section className="finance lbbl-finance"><Image src="/images/finan-scaled.webp" alt="" fill sizes="100vw"/><div className="finance-copy"><h2>Treatment Today, Pay later</h2><p>We accept Cherry &amp; CareCredit!</p><a href={BOOK} target="_blank" rel="noopener noreferrer">Explore Financing Options</a></div></section>
+    <section className="finance lbbl-finance"><Image src="/images/finan-scaled.webp" alt="" fill sizes="100vw"/><div className="finance-copy"><h2>Treatment Today, Pay later</h2><p>We accept Cherry &amp; CareCredit!</p><a href="/financing">Explore Financing Options</a></div></section>
   </SiteFrame>;
 }
