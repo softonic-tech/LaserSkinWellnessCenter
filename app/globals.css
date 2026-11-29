@@ -2223,3 +2223,15 @@ body{background:#fff;overflow-x:hidden}
 .footer-hours{border-bottom:1px solid rgba(255,255,255,.28)}
 .footer-bbb{position:relative;z-index:2;display:inline-block;margin-top:22px}
 }
+@media(max-width:1000px){
+.discover{display:flex;flex-direction:column;height:auto;min-height:0;background:#3a0d78;padding:28px 0 8px;overflow:hidden}
+.discover-bg{display:none}
+.discover h2{position:relative;left:auto;top:auto;transform:none;width:auto;margin:0 20px 16px;color:#fff;font-size:32px;line-height:36px;text-align:center}
+.discover-col{min-height:0}
+.discover-body,.discover-face{justify-content:flex-start;padding:4px 16px 20px}
+.discover-body ul,.discover-face ul{position:static;top:auto;right:auto;align-items:stretch;gap:4px;margin:0 0 16px}
+.discover button,.discover-face button{width:100%;text-align:left;font-size:18px;line-height:26px;padding:12px 14px}
+.discover-foot{align-items:stretch;margin-top:0}
+.discover-foot p{max-width:none;margin:0 0 16px;font-size:16px;line-height:24px}
+.discover-outline,.discover-fill{width:100%;padding:16px 20px}
+}

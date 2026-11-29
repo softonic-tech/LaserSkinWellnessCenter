@@ -159,7 +159,6 @@ export default function WeightLossProgram(){
               </article>;
             })}
           </div>
-          <a className="wlp-more" href="/testimonials">More Reviews</a>
         </div>
       </div>
     </section>
