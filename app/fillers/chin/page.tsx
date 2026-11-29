@@ -18,7 +18,7 @@ const toc:[string,string][]=[
   ['#benefits','Benefits of Chin Fillers'],
   ['#cost','Cost of Chin Filler\nin Chicago, IL']
 ];
-const types=[
+const types:[string,string][]=[
   ['Hyaluronic Acid Fillers','Juvéderm Voluma and Restylane Lyft are common choices for the chin. They draw moisture into the skin for a smooth contour, and because hyaluronic acid already exists in the body they are well tolerated. Results show right away and can be adjusted or dissolved if needed.'],
   ['Calcium Hydroxylapatite (CaHA) Fillers','Radiesse holds microscopic particles in a gel, so it builds structure in the chin and also prompts collagen. The lift is there at the visit, and firmness keeps improving over the following weeks.'],
   ['Poly-L-Lactic Acid (PLLA) Fillers','Sculptra Aesthetic does not add instant volume. It asks the skin to rebuild its own support, so the change shows up gradually and tends to last longer. It suits people who want a slow, subtle improvement.']

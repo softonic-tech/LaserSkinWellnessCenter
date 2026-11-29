@@ -17,7 +17,7 @@ const toc:[string,string][]=[
   ['#cost','Cost of Dermal Fillers'],
   ['#why','Why Choose Us for Your\nDermal Filler Treatment?']
 ];
-const types=[
+const types:[string,string][]=[
   ['Hyaluronic Acid','A naturally occurring substance in the body, hyaluronic acid fillers add volume and hydration to the skin. They are versatile, commonly used for facial wrinkles and lip augmentation, and can be dissolved if needed.'],
   ['Calcium Hydroxyapatite','This mineral-like compound stimulates natural collagen production while providing immediate volume. It\'s often used for deeper wrinkles and facial contouring, with results lasting longer than hyaluronic acid fillers.'],
   ['Poly-l-lactic Acid','A biocompatible synthetic substance, poly-l-lactic acid works by stimulating the body\'s own collagen production. It provides gradual, long-lasting results and is typically used for treating deeper facial wrinkles and restoring facial volume.']
@@ -31,7 +31,7 @@ const sites:[string,string,string?][]=[
   ['Jawline','Enhance definition along the lower edge of the jaw','/fillers/jawline'],
   ['Chin','The protruding area below the lower lip can be augmented','/fillers/chin']
 ];
-const steps=[
+const steps:[string,string][]=[
   ['Consultation','Your journey begins with a thorough consultation with our expert team. We\'ll take the time to understand your aesthetic goals, assess your facial anatomy, and discuss your medical record. Using our advanced imaging technology, we can even show you a preview of potential results. Together, we\'ll develop an individualized treatment plan tailored to your unique needs and desires. This step is crucial in ensuring you achieve the natural-looking results you\'re seeking.'],
   ['Preparation','Once your treatment plan is established, we\'ll prepare you for the procedure. The treatment area will be thoroughly cleansed to minimize any risk of infection. We understand that comfort is a priority, so we offer various options to ensure a pain-free experience. Depending on your preference and the areas being treated, we may apply a topical numbing cream, use a local anesthetic, or employ our advanced cooling technology to minimize discomfort.'],
   ['Injection','The actual injection process is where the art and science of facial fillers come together. Using ultra-fine needles or cannulas, our skilled practitioners will carefully inject the chosen filler into the targeted areas. The amount and type of filler used will depend on your specific needs and desired results.'],

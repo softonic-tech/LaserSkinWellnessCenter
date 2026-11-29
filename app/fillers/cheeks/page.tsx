@@ -19,7 +19,7 @@ const toc:[string,string][]=[
   ['#cost','Cost of Cheek Fillers\nin Chicago'],
   ['#different','What Makes Our Cheek Fillers\nDifferent From Others?']
 ];
-const types=[
+const types:[string,string][]=[
   ['Hyaluronic Acid Fillers','Hyaluronic acid (HA) is a naturally occurring substance that retains moisture and adds volume. Popular HA fillers for the cheeks include Juvéderm Voluma and Restylane Lyft. They are favored for a smooth feel, predictable results, and the option to dissolve them if needed. Voluma lifts and contours. Lyft adds structure with a soft finish. Results typically last 12 to 18 months.'],
   ['Calcium Hydroxylapatite (CaHA) Fillers','Radiesse is the best-known filler in this group. Tiny calcium microspheres in a gel add volume right away and stimulate collagen over time. It is firmer than hyaluronic acid, so it suits patients who need more structure in the cheeks. Results can last 12 to 24 months.'],
   ['Other Formulations','Sculptra Aesthetic uses poly-L-lactic acid to build collagen gradually. It is not an instant plumping filler. It is a fit when you want longer-term volume and a subtle change. Dr. Parikh will look at your skin, your goals, and how soon you want to see a change before choosing a product.']

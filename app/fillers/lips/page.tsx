@@ -16,12 +16,12 @@ const toc:[string,string][]=[
   ['#cost','Lip Fillers Cost in Chicago'],
   ['#why','Why Choose Us for Lip\nFiller Treatment?']
 ];
-const types=[
+const types:[string,string][]=[
   ['Hyaluronic Acid Fillers','Hyaluronic acid-based lip injections are the most popular and versatile lip enhancement option. These dermal fillers provide natural-looking volume, smooth vertical lip lines, and create a more defined lip contour. They attract moisture to the lip area, resulting in a plump, hydrated appearance that looks and feels entirely natural.'],
   ['Calcium Hydroxyapatite Fillers','Calcium hydroxyapatite lip implants offer a longer-lasting solution for lip augmentation. This unique substance not only provides immediate volume but also stimulates natural collagen production. The result is a gradual, subtle enhancement that continues to improve the lip\'s texture and fullness over time.'],
   ['Poly-l-lactic Acid Fillers','Poly-l-lactic acid lip injections are designed for patients seeking a more gradual and long-term lip enhancement approach. These biostimulatory fillers work by encouraging the body\'s natural collagen production, creating a progressive improvement in lip volume and texture. The results develop over several months, offering a more subtle and natural transformation.']
 ];
-const steps=[
+const steps:[string,string][]=[
   ['Consultation and Assessment','Our practitioners will discuss your custom lip augmentation goals, examine your facial structure, and recommend the most suitable lip filler treatment. During this first step, we take the time to understand your specific desires, whether you\'re seeking subtle enhancement of the upper lip or more dramatic volume. Our team will analyze your natural lip shape, symmetry, and facial proportions to develop a customized approach that delivers beautiful, natural-looking results.'],
   ['Preparation','The treatment area is thoroughly cleansed, and a topical numbing cream is applied to minimize discomfort. Most lip fillers contain lidocaine, further enhancing comfort during the procedure. Before the injections, we carefully mark the precise areas of treatment so the enhancement stays symmetrical and balanced.'],
   ['Precise Injection','Using ultra-fine needles, we strategically inject dermal fillers to address lip lines, enhance lip volume, and create balanced results. The filler is distributed evenly so the enhancement stays smooth and respects the natural contours of your lips. The injection process typically takes 15 to 30 minutes.'],

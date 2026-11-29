@@ -19,7 +19,7 @@ const toc:[string,string][]=[
   ['#cost','Cost of Jawline Fillers\nin Chicago, IL'],
   ['#different','What Makes Our Treatments\nDifferent From Others?']
 ];
-const types=[
+const types:[string,string][]=[
   ['Hyaluronic Acid (HA)','Hyaluronic acid fillers are a common choice because they feel smooth and can be adjusted or dissolved later. Juvéderm Voluma and Restylane Lyft are often used along the jaw and chin to add volume and a cleaner line. They draw water into the area for a subtle lift. Because they are temporary, the plan can be refined over time.'],
   ['Calcium Hydroxylapatite (CaHA)','Radiesse is a CaHA filler that adds volume right away and encourages collagen. It is thicker than hyaluronic acid, so it can create a sharper jawline. Results usually last longer than HA fillers and can be shaped to the face in front of us.'],
   ['Poly-L-Lactic Acid (PLLA)','Sculptra Aesthetic does not plump instantly. It asks the body to rebuild collagen, so the jawline fills in over several weeks. That slower change suits people who want a long-term structural improvement. It is usually done as a series.']
