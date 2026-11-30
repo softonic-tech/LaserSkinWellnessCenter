@@ -12,7 +12,6 @@ const bodyLeft:Item[]=[
 ];
 const bodyRight:Item[]=[
   {name:'Liquid Lipo', href:'/liquid-lipo', note:'Injectable fat reduction'},
-  {name:'Body Sculpting', href:'/body-sculpting', note:'Muscle definition'},
   {name:'Weight Loss Program', href:'/weight-loss-program', note:'Physician-guided plan'},
   {name:'Oligio Skin Tightening', href:'/skin-tightening', note:'Radiofrequency firming'},
 ];
@@ -28,16 +27,13 @@ const fillerAreas:Item[]=[
 ];
 const faceAfter:Item[]=[
   {name:'Microneedling with PRP', href:'/microneedling-with-prp', note:'Texture, tone, and scars'},
-  {name:'Plant Stem Cells', href:'/exoe', note:'EXOE skin renewal'},
   {name:'VI Chemical Peel', href:'/vi-chemical-peel', note:'Tone and clarity'},
 ];
 const faceRight:Item[]=[
   {name:'Laser Genesis', href:'/laser-genesis', note:'Pores, redness, texture'},
   {name:'Facials', href:'/facials', note:'Custom skin treatments'},
   {name:'Plasma Bio Stimulator', href:'/cellenis-derma', note:'Glow from your platelets'},
-  {name:'Hair Growth Treatment', href:'/derive', note:'Support for thinning hair'},
   {name:'Oligio Skin Tightening', href:'/skin-tightening', note:'Firm the face and neck'},
-  {name:'Peptide Therapy', href:'/peptide-therapy', note:'Collagen and hydration'},
 ];
 
 export default function TreatmentMenu({onNavigate}:{onNavigate:()=>void}){

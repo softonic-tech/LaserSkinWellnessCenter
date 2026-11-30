@@ -25,9 +25,7 @@ const menu:[string,string,string][]=[
   ['Customized Facial','1 hour','The esthetician builds the facial around your skin and includes microdermabrasion.']
 ];
 const addons:[string,string,string][]=[
-  ['LED Add-On','20 minutes','LED therapy can be added to any facial area for an extra benefit on top of the treatment you already booked.'],
-  ['Red Light Therapy','20 minutes, $30','Targeted red light with any facial, to support rejuvenation and healing.'],
-  ['Brow Wax and Tint','With a facial or on its own','Brow wax and brow tinting can be added to your facial, or booked by themselves.']
+  ['LED Add-On','20 minutes','LED therapy can be added to any facial area for an extra benefit on top of the treatment you already booked.']
 ];
 const tips=[
   'A little flush is common and fades quickly',
@@ -84,7 +82,7 @@ export default function Facials(){
 
     <section className="lp-panel" id="pair">
       <h2>Complementary <span>Treatments</span></h2>
-      <p className="lp-lead">Add-ons that sit on top of a facial, or, for brows, can be booked on their own.</p>
+      <p className="lp-lead">An add-on that sits on top of a facial.</p>
       <div className="fc-pair">
         <img src="/images/fc/pair.webp" alt="Calm, even skin after a facial"/>
         <div>{addons.map(([title,time,body])=><article key={title}><span>{time}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
