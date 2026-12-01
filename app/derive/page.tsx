@@ -99,7 +99,7 @@ export default function Derive(){
         <h2>What Is <span>DE|RIVE?</span></h2>
         <p>DE|RIVE Hair Support Serum nourishes the scalp and helps wake hair follicles. It uses plant-based exosomes, growth factors, and calming ingredients instead of medication or surgery.</p>
         <p>It works on circulation, hydration, and follicle strength, and on the things that stall growth: inflammation, poor blood flow, and follicles that have gone quiet.</p>
-        <p>It also pairs with <a href="/microneedling-with-prp">PRP and microneedling</a> when the plan calls for deeper absorption.</p>
+        <p>It also pairs with <a href="/microneedling-with-exosomes">microneedling</a> when the plan calls for deeper absorption.</p>
       </div>
     </section>
 

@@ -26,7 +26,7 @@ const fillerAreas:Item[]=[
   {name:'Chin', href:'/fillers/chin', note:'Balance and projection'},
 ];
 const faceAfter:Item[]=[
-  {name:'Microneedling with PRP', href:'/microneedling-with-prp', note:'Texture, tone, and scars'},
+  {name:'Microneedling with Exosomes', href:'/microneedling-with-exosomes', note:'Exosomes and PDRN'},
   {name:'VI Chemical Peel', href:'/vi-chemical-peel', note:'Tone and clarity'},
 ];
 const faceRight:Item[]=[

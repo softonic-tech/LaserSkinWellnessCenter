@@ -2324,3 +2324,21 @@ body{background:#fff;overflow-x:hidden}
 @media(prefers-reduced-motion:reduce){
 .hol-card{transition:none}
 }
+.fl-hero.mn-hero div{width:min(460px,42%)}
+.fl-hero.mn-hero h1{font-size:36px;line-height:44px}
+.mn-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;width:min(1100px,100%);margin:0 auto}
+.mn-how article{padding:28px 22px;background:#fff;box-shadow:0 8px 30px rgba(95,47,198,.08);text-align:left}
+.mn-how h3{margin:0 0 10px;font-family:Karla,Arial,sans-serif;font-weight:700;font-size:20px;line-height:26px;color:#4F10A9;text-align:left}
+.mn-how p{margin:0;font-family:Karla,Arial,sans-serif;font-size:16px;line-height:26px;color:#222;text-align:left}
+.mn-benefits .fl-checks{width:min(760px,100%);margin:0 auto}
+.mn-benefits .fl-checks li{padding:16px 18px 16px 46px;background:#F8F5FF}
+.mn-benefits .fl-checks li::before{left:16px;top:16px}
+.fl-split p.mn-note{margin-top:18px;font-size:15px;line-height:24px;color:#5c4d6e}
+@media(max-width:1024px){
+.fl-hero.mn-hero div{width:min(100%,460px)}
+.mn-how{grid-template-columns:1fr}
+}
+@media(max-width:767px){
+.fl-hero.mn-hero div{width:100%}
+.fl-hero.mn-hero h1{font-size:32px;line-height:38px}
+}

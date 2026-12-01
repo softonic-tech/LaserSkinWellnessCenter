@@ -121,7 +121,7 @@ export default function CellenisDerma(){
       <h2>What to <span>Expect</span></h2>
       <p className="lp-lead">The visit is usually 45 to 60 minutes and happens in the office. Downtime is short.</p>
       <div className="pb-proc">
-        <ol className="ck-steps">{steps.map(([title,body])=><li key={title}><strong>{title}</strong>{body.includes('microneedling')?<>Stay hydrated, and skip alcohol and blood-thinning medication beforehand. A numbing cream can be used if the plan includes injections or <a href="/microneedling-with-prp">microneedling</a>.</>:body}</li>)}</ol>
+        <ol className="ck-steps">{steps.map(([title,body])=><li key={title}><strong>{title}</strong>{body.includes('microneedling')?<>Stay hydrated, and skip alcohol and blood-thinning medication beforehand. A numbing cream can be used if the plan includes injections or <a href="/microneedling-with-exosomes">microneedling</a>.</>:body}</li>)}</ol>
         <img src="/images/pb/procedure.webp" alt="Cellenis Derma applied in the treatment room"/>
       </div>
     </section>
