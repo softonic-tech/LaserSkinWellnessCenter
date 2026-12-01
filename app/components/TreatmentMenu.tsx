@@ -31,6 +31,8 @@ const faceAfter:Item[]=[
 ];
 const faceRight:Item[]=[
   {name:'Laser Genesis', href:'/laser-genesis', note:'Pores, redness, texture'},
+  {name:'Pico Laser', href:'/pico-laser', note:'Tattoos and pigmentation'},
+  {name:'Carbon Laser Facial', href:'/carbon-laser-facial', note:'Hollywood Peel'},
   {name:'Facials', href:'/facials', note:'Custom skin treatments'},
   {name:'Plasma Bio Stimulator', href:'/cellenis-derma', note:'Glow from your platelets'},
   {name:'Oligio Skin Tightening', href:'/skin-tightening', note:'Firm the face and neck'},
