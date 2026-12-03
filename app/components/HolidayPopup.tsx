@@ -15,7 +15,7 @@ const offers:{day:number; name:string; price:string; note:string}[]=[
   {day:7, name:'Gift Card Day', price:'$150 card + $20 January credit', note:'Or pay $200 for a $250 card · Save $50'},
   {day:8, name:'Pico Tattoo Removal', price:'Small $150 / Medium $175', note:'Save $25 on small · $50 on medium'},
   {day:9, name:'Holiday Bright Eyes', price:'$3,199 for the package', note:'2 Cellenis Derma + 4 Light Eyes treatments'},
-  {day:10, name:'Liquid BBL', price:'$700 off', note:'400 mL minimum'},
+  {day:10, name:'Liquid BBL', price:'$500 off', note:'400 mL minimum'},
   {day:11, name:'VI Peel + Tox', price:'$749', note:'Save up to $226 · 1 VI Peel + up to 50 units of tox'},
   {day:12, name:'Tox + Filler Finale', price:'$1,100', note:'Save up to $300 · 1 syringe HA filler + up to 50 units of tox'}
 ];
